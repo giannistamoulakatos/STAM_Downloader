@@ -4,7 +4,7 @@ This program is designed for downloading videos and audio from YouTube. It suppo
 
 ```bash
 pip install -r requirements.txt
-python3 'Program_Downloader mp3 mp4.py'
+python3 'stam_downloader.py'
 ```
 When run the commands it will open one window. Is the downloader
 
